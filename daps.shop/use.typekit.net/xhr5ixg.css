@@ -1,0 +1,59 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * articulat-cf:
+ *   - http://typekit.com/eulas/000000000000000077524f49
+ *   - http://typekit.com/eulas/000000000000000077524f45
+ *   - http://typekit.com/eulas/000000000000000077524f46
+ *   - http://typekit.com/eulas/000000000000000077524f47
+ * articulat-heavy-cf:
+ *   - http://typekit.com/eulas/000000000000000077524f4a
+ *   - http://typekit.com/eulas/000000000000000077524f41
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2026-11-19 07:44:03 UTC"}*/
+
+@import url("../p.typekit.net/p.css");
+
+@font-face {
+font-family:"articulat-cf";
+src:url("af/2c0cee/000000000000000077524f49/31/l.woff") format("woff2"),url("af/2c0cee/000000000000000077524f49/31/d.woff") format("woff"),url("af/2c0cee/000000000000000077524f49/31/a.bin") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"articulat-cf";
+src:url("af/df7eab/000000000000000077524f45/31/l.woff") format("woff2"),url("af/df7eab/000000000000000077524f45/31/d.woff") format("woff"),url("af/df7eab/000000000000000077524f45/31/a.bin") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"articulat-cf";
+src:url("af/eb68ab/000000000000000077524f46/31/l.woff") format("woff2"),url("af/eb68ab/000000000000000077524f46/31/d.woff") format("woff"),url("af/eb68ab/000000000000000077524f46/31/a.bin") format("opentype");
+font-display:auto;font-style:italic;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"articulat-cf";
+src:url("af/cd85a9/000000000000000077524f47/31/l.woff") format("woff2"),url("af/cd85a9/000000000000000077524f47/31/d.woff") format("woff"),url("af/cd85a9/000000000000000077524f47/31/a.bin") format("opentype");
+font-display:auto;font-style:italic;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"articulat-heavy-cf";
+src:url("af/768025/000000000000000077524f4a/31/l.woff") format("woff2"),url("af/768025/000000000000000077524f4a/31/d.woff") format("woff"),url("af/768025/000000000000000077524f4a/31/a.bin") format("opentype");
+font-display:auto;font-style:normal;font-weight:900;font-stretch:normal;
+}
+
+@font-face {
+font-family:"articulat-heavy-cf";
+src:url("af/b5ab6b/000000000000000077524f41/31/l.woff") format("woff2"),url("af/b5ab6b/000000000000000077524f41/31/d.woff") format("woff"),url("af/b5ab6b/000000000000000077524f41/31/a.bin") format("opentype");
+font-display:auto;font-style:italic;font-weight:900;font-stretch:normal;
+}
+
+.tk-articulat-cf { font-family: "articulat-cf",sans-serif; }
+.tk-articulat-heavy-cf { font-family: "articulat-heavy-cf",sans-serif; }
