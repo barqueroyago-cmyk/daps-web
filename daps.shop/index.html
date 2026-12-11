@@ -16,7 +16,6 @@
 <link rel="apple-touch-icon" href="daps.shop/cdn/shop/files/PHOTO-2026-04-10-17-01-48_3.jpg"><title>Daps - energy made easy &ndash; Daps Energy</title><meta name="description" content="half a cup of coffee in a breath strip. Natural caffeine and B vitamins in a tiny strip that melts on your tongue in seconds."><link rel="preconnect" href="https://use.typekit.net" crossorigin>
 <link rel="preconnect" href="https://p.typekit.net" crossorigin>
 <link rel="stylesheet" href="use.typekit.net/xhr5ixg.css">
-<script>try{if(document.cookie.indexOf('cookieconsent_status=')<0&&localStorage.getItem('dxNoBanner')!=='1')document.documentElement.classList.add('dx-cc')}catch(e){document.documentElement.classList.add('dx-cc')}</script>
 <link href="daps.shop/cdn/shop/t/143/assets/dtc.css" rel="stylesheet" type="text/css" media="all">
 <script src="daps.shop/cdn/shop/t/143/assets/dtc.js" defer></script><meta property="og:site_name" content="Daps Energy">
 <meta property="og:type" content="website">
@@ -92,13 +91,6 @@ Shopify.SignInWithShop.User.recognized = false;</script>
   window.Shopify.SignInWithShop.eligible = true;
 </script>
 <script id="shop-js-analytics" type="application/json">{"pageType":"index"}</script>
-<script defer async type="module" src="cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
-<script type="module">
-  await import("https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
-
-  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"backendHost":"ZGFwcy5zaG9w"});
-
-</script>
 <script>
   window.Shopify = window.Shopify || {};
   if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
@@ -148,456 +140,13 @@ Shopify.SignInWithShop.User.recognized = false;</script>
       </style>
 
 <script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
-<!-- BEGIN app block: shopify://apps/consentmo-gdpr/blocks/ada_compliance/4fbe573f-a377-4fea-9801-3ee0858cae41 -->
-<!-- END app block --><!-- BEGIN app block: shopify://apps/consentmo-gdpr/blocks/gdpr_cookie_consent/4fbe573f-a377-4fea-9801-3ee0858cae41 -->
-<link rel="preconnect" href="https://app.consentmo.com" crossorigin data-csm-preconnect="app">
-<link rel="dns-prefetch" href="https://workers.consentmo.com" data-csm-preconnect="workers">
-<link rel="dns-prefetch" href="https://storage.consentmo.com" data-csm-preconnect="storage"><script data-csm-layout-prefetch-loader>
-(function () {
-  try {
-    var layouts = {
-      banner: "https:\/\/cdn.shopify.com\/extensions\/01a2604a-2054-745d-b91e-6b6e220cc16f\/gdpr-backpack-996\/assets\/layout-cookie-bar.consentmo.js",
-      dialog: "https:\/\/cdn.shopify.com\/extensions\/01a2604a-2054-745d-b91e-6b6e220cc16f\/gdpr-backpack-996\/assets\/layout-cookie-dialog.consentmo.js",
-      box: "https:\/\/cdn.shopify.com\/extensions\/01a2604a-2054-745d-b91e-6b6e220cc16f\/gdpr-backpack-996\/assets\/layout-cookie-box.consentmo.js",
-      smart: "https:\/\/cdn.shopify.com\/extensions\/01a2604a-2054-745d-b91e-6b6e220cc16f\/gdpr-backpack-996\/assets\/layout-cookie-smart-banner.consentmo.js",
-      mobile: "https:\/\/cdn.shopify.com\/extensions\/01a2604a-2054-745d-b91e-6b6e220cc16f\/gdpr-backpack-996\/assets\/layout-mobile-cookie-bar.consentmo.js"
-    };
-    var wanted = Object.keys(layouts);
-    try {
-      var raw = localStorage.getItem('gdprCache');
-      var cache = raw ? JSON.parse(raw) : null;
-      var settings = cache && cache.getCookieConsentSettings;
-      if (typeof settings === 'string') settings = JSON.parse(settings);
-      var barType = settings && settings.bar_type;
-      if (barType === 'banner' || barType === 'dialog' || barType === 'box' || barType === 'smart') {
-        wanted = [barType];
-        var nativeMobile = settings.native_mobile_view;
-        if (nativeMobile === true || nativeMobile === 'true' || nativeMobile === '1' || nativeMobile === 1) {
-          wanted.push('mobile');
-        }
-      }
-    } catch (e) {}
-    var head = document.head || document.documentElement;
-    wanted.forEach(function (key) {
-      var link = document.createElement('link');
-      link.rel = 'prefetch';
-      link.href = layouts[key];
-      link.setAttribute('data-csm-layout-prefetch', key);
-      head.appendChild(link);
-    });
-  } catch (e) {}
-})();
-</script><script>
-(function () {
-  try {
-    document.documentElement.classList.add('csm-cookie-embed');
-  } catch (e) {}
-})();
-</script><script data-consentmo-data-src-bootstrap>
-(function () {
-  'use strict';
-  if (window.__consentmoDataSrcBootstrapInit) return;
-  window.__consentmoDataSrcBootstrapInit = true;
-
-  var DATA_SRC_SELECTOR = [
-    'script[data-src*="consentmo_cookie_consent"]',
-    'script[data-src*="gdpr_cookie_consent.min"]',
-    'script[data-src*="gdrp_cookie_consent_unlimited"]'
-  ].join(',');
-
-  function activateConsentmoDataSrcScripts() {
-    if (!window.Shopify || !window.Shopify.shop) return;
-    document.querySelectorAll(DATA_SRC_SELECTOR).forEach(function (scriptEl) {
-      // getAttribute: src="" must not count as "already has src" (.src === page URL).
-      if (scriptEl.getAttribute('src')) return;
-      var url = scriptEl.getAttribute('data-src');
-      if (!url) return;
-      if (scriptEl.getAttribute('type') === 'text/plain') {
-        scriptEl.removeAttribute('type');
-      }
-      scriptEl.src = url;
-    });
-  }
-  function scheduleActivation() {
-    activateConsentmoDataSrcScripts();
-    // Retry on next task so other DCL handlers (lazy-loaders) can finish setting Shopify.shop / data-src first.
-    setTimeout(activateConsentmoDataSrcScripts, 0);
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', scheduleActivation, { once: true });
-  } else {
-    scheduleActivation();
-  }
-})();
-</script><script data-consentmo-cookie-guard>
-(function () {
-  'use strict';
-  if (window.__consentmoCookieGuardInit) return;
-  window.__consentmoCookieGuardInit = true;
-  try {
-    var entries = null;
-    if (!entries || !entries.length) return;
-    var native = Object.getOwnPropertyDescriptor(Document.prototype, 'cookie');
-    if (!native || !native.get || !native.set) return;
-
-    var readAll = function () { return native.get.call(document); };
-    var writeRaw = function (value) { native.set.call(document, value); };
-    var nameOf = function (value) {
-      var str = String(value);
-      var eq = str.indexOf('=');
-      return (eq === -1 ? str : str.slice(0, eq)).replace(/^\s+|\s+$/g, '');
-    };
-    var storedValue = function (name) {
-      var parts = readAll().split('; ');
-      for (var i = 0; i < parts.length; i++) {
-        if (nameOf(parts[i]) === name) return decodeURIComponent(parts[i].slice(parts[i].indexOf('=') + 1));
-      }
-      return null;
-    };
-    var hasStoredChoice = function () { return readAll().indexOf('cookieconsent_status') !== -1; };
-
-    var allowed = { analytics: false, marketing: false, functionality: false };
-    if (hasStoredChoice()) {
-      var off = (storedValue('cookieconsent_preferences_disabled') || '').split(',');
-      Object.keys(allowed).forEach(function (c) { allowed[c] = off.indexOf(c) === -1; });
-    }
-
-    var isHeld = function (name) {
-      if (!name) return false;
-      for (var i = 0; i < entries.length; i++) {
-        var e = entries[i];
-        if (allowed[e.category] === true) continue;
-        var cookies = e.cookies || [];
-        for (var j = 0; j < cookies.length; j++) {
-          var p = cookies[j];
-          var hit = p.charAt(p.length - 1) === '*' ? name.indexOf(p.slice(0, -1)) === 0 : name === p;
-          if (hit) return true;
-        }
-      }
-      return false;
-    };
-    var isDeletion = function (value) {
-      var str = String(value);
-      var maxAge = /;\s*max-age\s*=\s*(-?\d+)/i.exec(str);
-      if (maxAge) return parseInt(maxAge[1], 10) <= 0;
-      var expires = /;\s*expires\s*=\s*([^;]+)/i.exec(str);
-      return !!expires && Date.parse(expires[1]) <= Date.now();
-    };
-
-    // Expired on the current host and every parent domain, where trackers usually set them.
-    var expire = function (name) {
-      var gone = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
-      var labels = location.hostname.split('.');
-      writeRaw(gone);
-      writeRaw(gone + '; domain=' + location.hostname);
-      for (var i = 0; i < labels.length - 1; i++) writeRaw(gone + '; domain=.' + labels.slice(i).join('.'));
-    };
-
-    var pageRules = null;
-    try {
-      var rawCache = localStorage.getItem('gdprCache');
-      var parsedCache = rawCache ? JSON.parse(rawCache) : null;
-      var cs = parsedCache && parsedCache.getCookieConsentSettings;
-      if (typeof cs === 'string') cs = JSON.parse(cs);
-      if (cs && cs.status !== 'disabled' && cs.enabled !== false && cs.enabled !== '0' && cs.enabled !== 0 && !(String(cs.enabled) === '2' && String(cs.admin_mode) !== '1')) {
-        var rawMode = cs.show_home_page_only;
-        var resolvedMode = (rawMode === true || rawMode === '1' || rawMode === 1) ? '1'
-          : (rawMode === '2' || rawMode === 2) ? '2'
-          : (rawMode === '3' || rawMode === 3) ? '3'
-          : (rawMode === false && String(cs.show_only_on_pages || '').replace(/^\s+|\s+$/g, '')) ? '3'
-          : (rawMode === false && String(cs.do_not_show_on_pages || '').replace(/^\s+|\s+$/g, '')) ? '2'
-          : '0';
-        pageRules = {
-          mode: resolvedMode,
-          exclude: String(cs.do_not_show_on_pages || ''),
-          include: String(cs.show_only_on_pages || '')
-        };
-      }
-    } catch (err) {}
-    var isPageSuppressed = function (rules) {
-      if (window.__csmCookieBannerPriority && window.__csmCookieBannerPriority.phase === 'skipped' && window.__csmCookieBannerPriority.reason === 'page_rules') {
-        return true;
-      }
-      if (!rules || !rules.mode || rules.mode === '0') return false;
-      var cleanPath = function (raw) {
-        var s = String(raw || '').replace(/^\s+|\s+$/g, '');
-        if (!s) return '';
-        if (/^https?:\/\//i.test(s)) {
-          try { s = new URL(s).pathname; } catch (e) {}
-        }
-        var q = s.indexOf('?'), h = s.indexOf('#');
-        var cut = q === -1 ? h : (h === -1 ? q : Math.min(q, h));
-        if (cut !== -1) s = s.slice(0, cut);
-        return s.toLowerCase();
-      };
-      var trimSlash = function (p) {
-        if (!p || p === '/') return '/';
-        var n = p.charAt(0) === '/' ? p : '/' + p;
-        return n.length > 1 ? (n.replace(/\/+$/, '') || '/') : n;
-      };
-      var rawLower = trimSlash(cleanPath(location.pathname) || '/');
-      var live = rawLower;
-      var sh = window.Shopify;
-      var root = sh && sh.routes && sh.routes.root ? String(sh.routes.root).toLowerCase() : '';
-      var loc = sh && sh.locale ? String(sh.locale).toLowerCase() : '';
-      if (root && root !== '/') {
-        var cr = root.replace(/\/+$/, '');
-        if (cr && (live === cr || live === cr + '/')) live = '/';
-        else if (cr && live.indexOf(cr + '/') === 0) live = live.slice(cr.length) || '/';
-      }
-      if (loc && live !== '/') {
-        if (live === '/' + loc || live === '/' + loc + '/') live = '/';
-        else if (live.indexOf('/' + loc + '/') === 0) live = '/' + live.slice(loc.length + 2);
-      }
-      live = trimSlash(live);
-      if (rules.mode === '1') return live !== '/';
-      var listRaw = rules.mode === '2' ? rules.exclude : rules.mode === '3' ? rules.include : '';
-      var items = String(listRaw || '').split(/[,\r\n]+/);
-      var list = [];
-      for (var idx = 0; idx < items.length; idx++) {
-        var entry = cleanPath(items[idx]);
-        if (!entry) continue;
-        list.push(entry === '/homepage' || entry.indexOf('*') !== -1 ? entry : trimSlash(entry));
-      }
-      var matches = function () {
-        if (!list.length) return false;
-        if (list.indexOf('/homepage') !== -1 && live === '/') return true;
-        if (list.indexOf(live) !== -1 || list.indexOf(rawLower) !== -1) return true;
-        for (var m = 0; m < list.length; m++) {
-          var it = list[m];
-          if (it.indexOf('*') === -1) continue;
-          var re = new RegExp('^' + it.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*') + '$');
-          if (re.test(live) || re.test(rawLower)) return true;
-          var cl = it.replace(/\*/g, '');
-          if (cl && (live.indexOf(cl) !== -1 || rawLower.indexOf(cl) !== -1)) return true;
-        }
-        return false;
-      };
-      if (rules.mode === '2') return list.length > 0 && matches();
-      if (rules.mode === '3') return list.length === 0 || !matches();
-      return false;
-    };
-    if (isPageSuppressed(pageRules)) {
-      Object.keys(allowed).forEach(function (c) { allowed[c] = true; });
-    }
-    var purge = function () {
-      readAll().split('; ').forEach(function (pair) {
-        var name = nameOf(pair);
-        if (isHeld(name)) expire(name);
-      });
-    };
-
-    Object.defineProperty(document, 'cookie', {
-      configurable: true,
-      get: readAll,
-      set: function (value) {
-        if (isHeld(nameOf(value)) && !isDeletion(value)) return;
-        writeRaw(value);
-      }
-    });
-    if (window.cookieStore && typeof window.cookieStore.set === 'function') {
-      var storeSet = window.cookieStore.set;
-      window.cookieStore.set = function (nameOrOptions) {
-        var name = nameOrOptions && typeof nameOrOptions === 'object' ? nameOrOptions.name : nameOrOptions;
-        if (isHeld(String(name || ''))) return Promise.resolve();
-        return storeSet.apply(this, arguments);
-      };
-    }
-    purge();
-
-    // Requests to a held tracker's hosts (and their subdomains) wait until its category is
-    // allowed: fetch and XHR are sent then, held scripts are added back and images get their src.
-    // Beacons are dropped. The store's own host is never held.
-    var holdsHosts = false;
-    for (var k = 0; k < entries.length; k++) {
-      if ((entries[k].hosts || []).length) holdsHosts = true;
-    }
-    var hostOf = function (url) {
-      try { return new URL(String(url), location.href).hostname.toLowerCase(); } catch (err) { return ''; }
-    };
-    var isHeldUrl = function (url, isScript) {
-      if (!url) return false;
-      if (!holdsHosts) return false;
-      var host = hostOf(url);
-      if (!host || host === location.hostname) return false;
-      for (var i = 0; i < entries.length; i++) {
-        if (allowed[entries[i].category] === true) continue;
-        var hosts = entries[i].hosts || [];
-        for (var j = 0; j < hosts.length; j++) {
-          var h = hosts[j];
-          if (host === h || host.slice(-(h.length + 1)) === '.' + h) return true;
-        }
-      }
-      return false;
-    };
-
-    var held = [];
-    var hold = function (url, isScript, release) {
-      held.push({ url: String(url), isScript: isScript, release: release });
-    };
-    var releaseAllowed = function () {
-      var ready = [];
-      held = held.filter(function (item) {
-        if (isHeldUrl(item.url, item.isScript)) return true;
-        ready.push(item);
-        return false;
-      });
-      ready.forEach(function (item) {
-        try { item.release(); } catch (err) { /* a failed replay must not stop the others */ }
-      });
-    };
-    var syncHolds = function () {
-      releaseAllowed();
-    };
-
-    if (holdsHosts) {
-      var nativeAppendChild = Node.prototype.appendChild;
-      var nativeInsertBefore = Node.prototype.insertBefore;
-      // A held script is added back as a new element with the same attributes and handlers.
-      var addScript = function (original, src) {
-        var script = document.createElement('script');
-        for (var a = 0; a < original.attributes.length; a++) {
-          script.setAttribute(original.attributes[a].name, original.attributes[a].value);
-        }
-        script.setAttribute('src', src);
-        script.async = true;
-        if (original.onload) script.onload = original.onload;
-        if (original.onerror) script.onerror = original.onerror;
-        nativeAppendChild.call(document.head || document.documentElement, script);
-      };
-      // True when the node is a held script that was kept out of the page.
-      var holdScript = function (node) {
-        if (!node || node.tagName !== 'SCRIPT') return false;
-        var src = node.getAttribute('src');
-        if (!isHeldUrl(src, true)) return false;
-        if (node.parentNode) node.parentNode.removeChild(node);
-        hold(src, true, function () { addScript(node, src); });
-        return true;
-      };
-      var holdScriptsIn = function (node) {
-        if (holdScript(node) || !node || !node.querySelectorAll) return;
-        var scripts = node.querySelectorAll('script[src]');
-        for (var i = 0; i < scripts.length; i++) holdScript(scripts[i]);
-      };
-
-      var scriptSrc = Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'src');
-      if (scriptSrc && scriptSrc.set) {
-        Object.defineProperty(HTMLScriptElement.prototype, 'src', {
-          configurable: true,
-          enumerable: scriptSrc.enumerable,
-          get: scriptSrc.get,
-          set: function (value) {
-            if (isHeldUrl(value, true)) {
-              var node = this;
-              hold(value, true, function () { addScript(node, String(value)); });
-              return;
-            }
-            scriptSrc.set.call(this, value);
-          }
-        });
-      }
-      var imageSrc = Object.getOwnPropertyDescriptor(HTMLImageElement.prototype, 'src');
-      if (imageSrc && imageSrc.set) {
-        Object.defineProperty(HTMLImageElement.prototype, 'src', {
-          configurable: true,
-          enumerable: imageSrc.enumerable,
-          get: imageSrc.get,
-          set: function (value) {
-            if (isHeldUrl(value, false)) {
-              var img = this;
-              hold(value, false, function () { imageSrc.set.call(img, value); });
-              return;
-            }
-            imageSrc.set.call(this, value);
-          }
-        });
-      }
-      Node.prototype.appendChild = function (child) {
-        if (holdScript(child)) return child;
-        return nativeAppendChild.call(this, child);
-      };
-      Node.prototype.insertBefore = function (child, ref) {
-        if (holdScript(child)) return child;
-        return nativeInsertBefore.call(this, child, ref);
-      };
-      holdScriptsIn(document.documentElement);
-      new MutationObserver(function (mutations) {
-        for (var m = 0; m < mutations.length; m++) {
-          var added = mutations[m].addedNodes;
-          for (var n = 0; n < added.length; n++) holdScriptsIn(added[n]);
-        }
-      }).observe(document.documentElement, { childList: true, subtree: true });
-
-      if (holdsHosts && typeof window.fetch === 'function') {
-        var nativeFetch = window.fetch;
-        window.fetch = function (input) {
-          var url = input && typeof input === 'object' && 'url' in input ? input.url : input;
-          if (!isHeldUrl(url, false)) return nativeFetch.apply(this, arguments);
-          var self = this;
-          var args = arguments;
-          return new Promise(function (resolve, reject) {
-            hold(url, false, function () { nativeFetch.apply(self, args).then(resolve, reject); });
-          });
-        };
-      }
-      if (holdsHosts && window.XMLHttpRequest) {
-        var xhrOpen = XMLHttpRequest.prototype.open;
-        var xhrSend = XMLHttpRequest.prototype.send;
-        XMLHttpRequest.prototype.open = function (method, url) {
-          this.__consentmoUrl = url;
-          return xhrOpen.apply(this, arguments);
-        };
-        XMLHttpRequest.prototype.send = function () {
-          if (!isHeldUrl(this.__consentmoUrl, false)) return xhrSend.apply(this, arguments);
-          var xhr = this;
-          var args = arguments;
-          hold(this.__consentmoUrl, false, function () { xhrSend.apply(xhr, args); });
-        };
-      }
-      if (holdsHosts && navigator.sendBeacon) {
-        var nativeBeacon = navigator.sendBeacon;
-        navigator.sendBeacon = function (url) {
-          if (isHeldUrl(url, false)) return true;
-          return nativeBeacon.apply(navigator, arguments);
-        };
-      }
-    }
-
-    var signalled = false;
-    var skipTimer;
-    document.addEventListener('consentmoSignal', function (ev) {
-      var d = ev && ev.detail;
-      var p = d && d.preferences;
-      if (!p) return;
-      signalled = true;
-      clearTimeout(skipTimer);
-      Object.keys(allowed).forEach(function (c) { allowed[c] = p[c] === true; });
-      if (!d.pageRuleSuppressed) purge();
-      syncHolds();
-    });
-    document.addEventListener('consentmoCookieBannerPriority', function (ev) {
-      var d = ev && ev.detail;
-      if (!d || d.phase !== 'skipped') return;
-      if (d.reason === 'page_rules') {
-        signalled = true;
-        clearTimeout(skipTimer);
-        Object.keys(allowed).forEach(function (c) { allowed[c] = true; });
-        syncHolds();
-        return;
-      }
-      if (signalled || hasStoredChoice()) return;
-      clearTimeout(skipTimer);
-      skipTimer = setTimeout(function () {
-        if (signalled) return;
-        Object.keys(allowed).forEach(function (c) { allowed[c] = true; });
-        syncHolds();
-      }, 3000);
-    });
-  } catch (e) {
-    /* any error leaves cookies untouched */
-  }
-})();
-</script>
+<!-- BEGIN app block: shopify://apps/intelligems-a-b-testing/blocks/intelligems-script/fa83b64c-0c77-4c0c-b4b2-b94b42f5ef19 --><script>
+  window._template = {
+    directory: "",
+    name: "index",
+    suffix: ""
+  };
+  window.__productIdFromTemplate = null;
 
 
 <!-- END app block --><!-- BEGIN app block: shopify://apps/intelligems-a-b-testing/blocks/intelligems-script/fa83b64c-0c77-4c0c-b4b2-b94b42f5ef19 --><script>
@@ -612,9 +161,6 @@ Shopify.SignInWithShop.User.recognized = false;</script>
     const data = {};return data;
   })();
 </script>
-
-<script type="module" blocking="render" fetchpriority="high" src="cdn.intelligems.io/esm/6aa37a3564e3/bundle.js" data-em-disable async></script>
-
 
 <!-- END app block --><!-- BEGIN app block: shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8 --><!-- Start of Judge.me Core -->
 
@@ -770,8 +316,7 @@ jdgm.loadCSS(jdgm.CDN_BASE_URL+"widget_base.css"):jdgm.loadCSS(jdgm.CDN_BASE_URL
 
 
 
-  <script async src="static.klaviyo.com/onsite/js/UjUsJG/klaviyo.js"></script>
-  <script>!function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();</script>
+
 
   
 
@@ -789,8 +334,6 @@ jdgm.loadCSS(jdgm.CDN_BASE_URL+"widget_base.css"):jdgm.loadCSS(jdgm.CDN_BASE_URL
 
 
 <!-- END app block --><script src="cdn.shopify.com/extensions/01a2608b-5610-70bb-8840-1ad393e2bb9a/judgeme-899/assets/loader.js" type="text/javascript" defer></script>
-<script src="cdn.shopify.com/extensions/01a2604a-2054-745d-b91e-6b6e220cc16f/gdpr-backpack-996/assets/consentmo_cookie_consent.js" type="text/javascript" defer></script>
-<script src="cdn.shopify.com/extensions/01a2604a-2054-745d-b91e-6b6e220cc16f/gdpr-backpack-996/assets/consentmo_ada.js" type="text/javascript" defer></script>
 <link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
 <script>
   window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
@@ -1137,6 +680,5 @@ jdgm.loadCSS(jdgm.CDN_BASE_URL+"widget_base.css"):jdgm.loadCSS(jdgm.CDN_BASE_URL
 }
 </script>
 <style> .plan__mode small {display: none;} </style>
-<script src="cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
 </body>
 </html>
