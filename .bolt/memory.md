@@ -2,26 +2,27 @@
 
 ## Product intent & audience
 
-- Source material is a saved snapshot of the user's existing Shopify site, **daps.shop** (homepage with its images, fonts, and scripts).
-- No app has been built from it yet; user asked for a status check.
-- Goal appears to be transforming the existing storefront into something new (redesign, landing page, or new store prototype) — exact intent not yet stated.
+- Project is the user's saved static snapshot of their live Shopify storefront, **daps.shop**, now being served as a functional site in Preview.
+- Goal achieved so far: faithful restoration — display the original page correctly with its design, images, fonts, and structure intact. No redesign requested or performed.
 
 ## Brand personality & voice
 
-- Brand identity inherited from daps.shop assets; no distinct new brand direction defined yet.
+- Brand identity comes entirely from the existing daps.shop assets (Typekit fonts, theme styles, homepage imagery); no new brand direction.
 
 ## Visual design & UX direction
 
-- Existing design system available via snapshot: homepage images, fonts, and scripts can be reused or referenced as the visual baseline.
-- No new aesthetic direction chosen yet.
+- Visual baseline is the original Shopify homepage: theme stylesheet (`dtc.css`), Typekit fonts, original images and markup must be preserved as-is.
+- Do not alter layout, typography, or content; fidelity to the live site is the standard.
 
 ## Decisions, constraints & rationale
 
-- Project starts from a scraped/saved copy of the live Shopify homepage rather than a blank scaffold — treat it as reference material, not as editable production code.
-- Explicit user instructions in `.bolt/prompt`: none.
+- Serving the snapshot with a minimal Vite setup; no scaffold replaced or files deleted.
+- Removed an invalid leftover XML declaration (scraper residue) on line 2 of index.html so the HTML parses.
+- Excluded three third-party scripts from Vite bundling (Shopify cart-sync, Intelligems, standard-actions) because their companion chunks weren't captured in the snapshot; one import-collector script was repointed to the real CDN. These are non-visual.
+- Known limitations in Preview: Shopify-hosted videos, live Judge.me reviews, cookie banner, and dynamic buy button require live services and may not render; static design/images/text/fonts load correctly.
 
 ## Open questions & assumptions
 
-- What does the user want to build from the snapshot? (Options offered: homepage redesign, new landing page, or prototype store experience.)
-- Should snapshot assets (fonts, images, scripts) be reused as-is or replaced with a fresh design system?
-- Assumption: user owns daps.shop content and its use is intended.
+- What's the next step after faithful restoration — redesign, new sections, interactivity, or deploying?
+- Assumption: user owns daps.shop content; snapshot is the single source of truth for now.
+- Open: whether external/live-service features should be stubbed, mocked, or left absent in Preview.
